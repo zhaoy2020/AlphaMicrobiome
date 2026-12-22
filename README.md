@@ -1,4 +1,8 @@
-<div align="center">
+[![PyPI version](https://img.shields.io/pypi/v/AlphaMicrobiome.svg?style=flat-square&logo=pypi)](https://pypi.org/project/AlphaMicrobiome/)
+[![Python versions](https://img.shields.io/pypi/pyversions/AlphaMicrobiome.svg?style=flat-square&logo=python)](https://pypi.org/project/AlphaMicrobiome/)
+[![License](https://img.shields.io/github/license/zhaoy2020/AlphaMicrobiome.svg?style=flat-square)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/zhaoy2020/AlphaMicrobiome.svg?style=flat-square&logo=github)](https://github.com/zhaoy2020/AlphaMicrobiome/stargazers)
+[![GitHub Actions Workflow Status](https://github.com/zhaoy2020/AlphaMicrobiome/actions/workflows/main.yml/badge.svg)](https://github.com/zhaoy2020/AlphaMicrobiome/actions)
 
 # AlphaMicrobiome
 
