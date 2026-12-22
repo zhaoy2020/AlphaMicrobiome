@@ -60,5 +60,5 @@ We welcome contributions! Please follow these steps:
 6. Push to your fork and open a Pull Request.
 
 # Citation
-
-[Zhao, Y., Huang, J., Liu, Z., Martin, F.M., Li, Y., Zeng, Q., Wang, Q., Wang, Z., 2026. Rhizosphere association consistently structures soil microbial communities in potato agroecosystems across nationwide environmental and management gradients. Microbiol. Res. 317, 128900. https://doi.org/10.1016/j.micres.2026.128900.](https://doi.org/10.1016/j.micres.2026.128900)
+1. [Zhao, Y., Chen, W., Shen, H., Xu, Y., Wang, Z., Wang, Q., 2026. Amplicon sequencing dataset of rhizosphere microbiomes associated with potato cultivation in Southwest China. Scientific Data. https://doi.org/10.1038/s41597-026-08622-0.](https://doi.org/10.1038/s41597-026-08622-0)
+2. [Zhao, Y., Huang, J., Liu, Z., Martin, F.M., Li, Y., Zeng, Q., Wang, Q., Wang, Z., 2026. Rhizosphere association consistently structures soil microbial communities in potato agroecosystems across nationwide environmental and management gradients. Microbiol. Res. 317, 128900. https://doi.org/10.1016/j.micres.2026.128900.](https://doi.org/10.1016/j.micres.2026.128900)
